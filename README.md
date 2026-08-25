@@ -1,3 +1,5 @@
+
+
 # Anki Fisica - Night Mode
 Utilizando la aplicacion Anki para repeticion espaciada,
 puedes estudiar de manera ordenada, ya sea recordar ecuaciones
@@ -143,6 +145,7 @@ Outputs de CSV funcionales, listos para utilizar y sin errores.
 Contiene jupyternotebooks que nos permite facilitar un poco la sintaxis de latex si te cuesta
 
 ## Mazos
+Recomiendo los mazos de `Calculo` y la seccion de Derivadas e Integrales
     submazo
 
 ## Ecuaciones para Memorizar
@@ -177,7 +180,7 @@ Contiene jupyternotebooks que nos permite facilitar un poco la sintaxis de latex
     Ecuaciones Diferenciales
         Series de Potencias y Bessel
         Transformada de Laplace
-    Fourier Analysis (incluye ED. Paricales)
+    Fourier Analysis (incluye ED. Parciales)
 
 ## Computacion
     Adobe After Fx Shortcuts
